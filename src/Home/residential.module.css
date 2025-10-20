@@ -1,0 +1,87 @@
+.parrent{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 90;
+
+}
+.cardcontiner{
+    width: 100%;
+}
+.button{
+    margin-left: 10px;
+    display: flex;
+    position: relative;
+    top: -390px;
+}
+.button11:hover{
+    transform: scale(1.1);
+}
+.button22:hover{
+    transform: scale(1.1);
+}
+.button11{
+width: 79.01872253417969px;
+height: 26px;
+opacity: 1;
+border-radius: 5px;
+border-width: 1px;
+background-color: #22222266;
+border: 1px solid #FFFFFF;
+margin-right: 5px;
+}
+.button1{
+    width: 55.01303482055664;
+height: 15;
+top: 20px;
+left: 26.01px;
+opacity: 1;
+font-family: "Lato", sans-serif;
+font-weight: 400;
+font-size: 12px;line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #FFFFFF;
+
+}
+.button22{
+    width: 30.007110595703125px;
+height: 26px;
+opacity: 1;
+background-color: #22222266;
+
+border-radius: 5px;
+border-width: 1px;
+border: 1px solid #FFFFFF
+}
+.button2{
+    width: 17.004030227661133;
+height: 15;
+top: 20px;
+left: 106.03px;
+opacity: 1;
+font-family: "Lato", sans-serif;
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FFFFFF;
+
+
+}
+  .pic{
+        width: 500px ;
+        height: 400px;
+        margin-left: 8px;
+    }
+@media(max-width:480px){
+    .parrent{
+        grid-template-columns: repeat(1,1fr);
+        overflow: hidden;
+    }
+    .pic{
+        width: 450px !important;
+    }
+    .cardcontiner{
+    width: 450px !important;
+}
+}

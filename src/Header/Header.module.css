@@ -1,0 +1,225 @@
+.parrent{
+    position: relative;
+    width: 100%;
+height: 90px;
+opacity: 1;
+padding-top: 10px;
+padding-right: 149px;
+padding-bottom: 10px;
+padding-left: 149px;
+gap: 10px;
+background: #EFF8FF;
+}
+.continer{
+    width: 100%;
+}
+.logotext{
+    width: 68.65582275390625px;
+height: 21.485363006591797px;
+top: 34.51px;
+opacity: 1;
+color: #222222;
+margin-left: 10px;
+}  
+.continernav{
+    display: flex;
+    position: absolute;
+    top: 30px;
+    left: 750px;
+    width: 539px;
+height: 19px;
+opacity: 1;
+gap: 30px;
+}
+.drobdown{
+    display: none;
+}
+.loginbutton{
+    position: absolute;
+    top: 20px;
+    right: 160px;
+    font-family: "Lato", sans-serif;
+    width: 135px;
+height: 38px;
+opacity: 1;
+padding-top: 13px;
+padding-right: 20px;
+padding-bottom: 13px;
+padding-left: 20px;
+gap: 10px;
+border-radius: 6px;
+text-align: center;
+background-color: #025595;
+transition:  0.2s;
+
+}
+.logbutton{
+    padding: 0  ;
+    font-family: "Lato", sans-serif;
+    text-decoration: none;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+.loginbutton:hover{
+    transform:scale(1.03);
+    box-shadow: 1px 1px 4px#08090a ;
+}
+.link{
+    text-decoration: none;
+    width: 46;
+height: 19;
+opacity: 1;
+font-family: "Lato", sans-serif;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #222222;
+
+}
+.btnnav{
+    display: none;
+}
+.desktopshow {
+    display: block !important;
+}
+
+@media(max-width:480px){
+    .continernav {
+    display: none;             
+    flex-direction: column;
+    position: relative;
+    top: 70px;
+    z-index: 1000;
+    right: 0px;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0px 2px 15px rgba(0.1,0.1,0.1,0.9);
+    }
+    .logbutton{
+        margin-top: 0;
+    }
+
+    .btnnav {
+            display: block !important;
+        position: absolute;
+        top: 24px;
+        left: 411px;
+        border: none;
+        font-size: 30px;
+    }
+
+    .show {
+    display: flex;
+        position: absolute;
+        top: 59px;
+        left: 267px;
+        height: 420px;
+        width: 200px;
+        padding: 0;
+    }
+    
+    .parrent{
+    width: 464px;
+padding-right: 0;
+padding-bottom: 10px;
+padding-left: 0;
+gap: 10px;
+background: #EFF8FF;
+    }
+    .link{
+        border-top: 1px solid black;
+        border-bottom: 1px solid black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 40px;
+line-height: 30px;
+    }
+    .link:hover{
+        background: #D7E6EA;
+
+    }
+    .loginbutton{
+    position: absolute;
+        top: 410px;
+        right: 20px;
+        font-family: "Lato", sans-serif;
+        width: 135px;
+        height: 38px;
+        opacity: 1;
+        padding-top: 13px;
+        padding-right: 20px;
+        padding-bottom: 13px;
+        padding-left: 20px;
+        gap: 10px;
+        border-radius: 6px;
+        text-align: center;
+        background-color: #025595;
+        transition: 0.2s;
+        z-index: 100000;
+    }
+    .logotext{
+    width: 68.65582275390625px;
+height: 21.485363006591797px;
+top: 34.51px;
+opacity: 1;
+color: #222222;
+margin-left: 10px;
+} 
+}
+@media (max-width: 480px) {
+    .loginbutton {
+    display: none;
+    }
+    .loginbutton.show {
+    display: flex;
+    }
+}
+
+.loginDesktop {
+    position: absolute;
+    top: 20px;
+    right: 160px;
+    display: block;
+    width: 135px;
+    height: 38px;
+    border-radius: 6px;
+    text-align: center;
+    background-color: #025595;
+    transition: 0.2s;
+}
+.loginDesktop:hover {
+    transform: scale(1.03);
+    box-shadow: 1px 1px 4px #08090a;
+}
+
+.loginMobile {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background-color: #025595;
+    border-radius: 6px;
+    margin-top: 15px;
+    width: 100%;
+    height: 40px;
+}
+
+.loginMobile.show {
+
+    display: flex
+;
+    position: relative;
+    left: 39px;
+    top: -16px;
+    width: 129px;}
+@media (max-width: 480px) {
+    .loginDesktop {
+        display: none;
+    }
+}

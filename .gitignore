@@ -1,0 +1,49 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+# تجاهل كل ملفات node_modules
+node_modules/
+
+# تجاهل ملفات build
+dist/
+build/
+
+# تجاهل ملفات نظام التشغيل أو مؤقتة
+.DS_Store
+Thumbs.db
+
+# السماح بمتابعة الصور في pic2
+!public/pic2/
+!public/pic2/*.jpg
+public/pic/com2.jpg
+# تجاهل كل الملفات القديمة في public/pic
+public/pic/com2.jpg
+public/pic/com3.jpg
+public/pic/com4.jpg
+public/pic/com5.jpg
+public/pic/com6.jpg
+
+# متابعة الملفات المهمة في pic2
+!public/pic2/
+!public/pic2/*.jpg

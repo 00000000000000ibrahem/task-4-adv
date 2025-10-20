@@ -1,0 +1,84 @@
+.father{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.parrent{
+    
+    text-align: center;
+    width: 480px;
+height: 255px;
+opacity: 1;
+top: 1px;
+gap: 10px;
+border-radius: 15px;
+padding-top: 30px;
+padding-right: 20px;
+padding-bottom: 30px;
+padding-left: 20px;
+transition:transform 0.2s, background-color 0.2s;
+}
+.parrent:hover{
+    transform:translateY(-10px) scale(1.01);
+    background-color: #025595;
+    border-radius: 20px ;
+}
+.parrent:hover p{
+    color: white;
+}
+.parrent:hove .para1{
+    color: white;
+}
+
+.para1{
+    padding-top:20px;
+    margin-bottom: 20px;
+    margin-left:-350px;
+}
+.para2{
+    margin-bottom: 20px;
+    margin-left: 20px;
+    width: 195px;
+height: 27px;
+opacity: 1;
+font-family: "Lato", sans-serif;
+font-weight: 600;
+font-style: Semi Bold;
+font-size: 22px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #222222;
+
+}
+.para3{
+    width: 300px;
+height: 48px;
+opacity: 1;
+top: 37px;
+font-family: "Lato", sans-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 24px;
+letter-spacing: 0%;
+color: #22222280;
+
+}
+.icon{
+        font-size: 40px;
+    margin-left: -281px;
+    margin-bottom: 10px;
+}
+@media(max-width:480px){
+    .father{
+    grid-template-columns: repeat(1,1fr);
+}
+.parrent{
+    
+    width: 420px;
+    height: 255px;
+    margin-left: 25px;
+    margin-bottom: 30px;
+
+}
+}
+

@@ -1,0 +1,40 @@
+.parrent{
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+.para1{
+    width: 553px;
+height: 47px;
+opacity: 1;
+font-family: "Lato", sans-serif;
+font-weight: 700;
+font-style: Bold;
+font-size: 39px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #222222;
+
+}
+.para2{
+    width: 382px;
+height: 26px;
+opacity: 1;
+font-family: "Lato", sans-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 15px;
+line-height: 26px;
+letter-spacing: 0%;
+color: #22222280;
+
+}
+@media(max-width:480px){
+    .para1{
+        margin-left: 30px;
+        width: 403px;
+    }
+    .para2{
+        margin-left: 60px;
+    }
+    
+}
